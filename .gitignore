@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual Environment
+venv/
+backend/venv/
+.env
+
+# Database
+*.db
+
+# Model
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# Node
+node_modules/
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+
+
